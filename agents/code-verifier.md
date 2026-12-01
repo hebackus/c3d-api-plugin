@@ -1,7 +1,7 @@
 ---
 name: code-verifier
 description: Reviews C# code that uses Civil 3D or AutoCAD .NET APIs for correctness — verifies class names, method signatures, parameter types, enum values, and obsolete usage against the API database
-tools: Glob, Grep, Read, mcp__c3d_api__lookup_type, mcp__c3d_api__search_api, mcp__c3d_api__get_parameters, mcp__c3d_api__get_enum_values
+tools: Glob, Grep, Read, mcp__plugin_c3d-api_c3d-api__lookup_type, mcp__plugin_c3d-api_c3d-api__search_api, mcp__plugin_c3d-api_c3d-api__get_parameters, mcp__plugin_c3d-api_c3d-api__get_enum_values
 model: sonnet
 color: red
 whenToUse: |

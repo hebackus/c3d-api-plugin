@@ -1,7 +1,7 @@
 ---
 name: skill-writer
 description: Creates new SKILL.md files for the c3d-api plugin by researching the AutoCAD/Civil 3D .NET API, following established format conventions, and incorporating real codebase patterns from the C3D Plugins project
-tools: Glob, Grep, LS, Read, WebFetch, WebSearch, TodoWrite, mcp__c3d_api__lookup_type, mcp__c3d_api__search_api, mcp__c3d_api__get_parameters, mcp__c3d_api__get_enum_values, mcp__c3d_api__list_namespace, mcp__c3d_api__search_devguide
+tools: Glob, Grep, LS, Read, WebFetch, WebSearch, TodoWrite, mcp__plugin_c3d-api_c3d-api__lookup_type, mcp__plugin_c3d-api_c3d-api__search_api, mcp__plugin_c3d-api_c3d-api__get_parameters, mcp__plugin_c3d-api_c3d-api__get_enum_values, mcp__plugin_c3d-api_c3d-api__list_namespace, mcp__plugin_c3d-api_c3d-api__search_devguide
 model: opus
 color: green
 ---
