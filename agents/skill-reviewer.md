@@ -1,7 +1,7 @@
 ---
 name: skill-reviewer
 description: Reviews c3d-api SKILL.md files for format compliance, API accuracy, missing gotchas, stale cross-references, and consistency with other skills in the plugin
-tools: Glob, Grep, LS, Read, WebFetch, WebSearch, TodoWrite, mcp__c3d_api__lookup_type, mcp__c3d_api__search_api, mcp__c3d_api__get_parameters, mcp__c3d_api__get_enum_values
+tools: Glob, Grep, LS, Read, WebFetch, WebSearch, TodoWrite, mcp__plugin_c3d-api_c3d-api__lookup_type, mcp__plugin_c3d-api_c3d-api__search_api, mcp__plugin_c3d-api_c3d-api__get_parameters, mcp__plugin_c3d-api_c3d-api__get_enum_values
 model: sonnet
 color: red
 ---

@@ -1,6 +1,6 @@
 {
   "name": "c3d-api",
-  "version": "2.0.0",
+  "version": "2.0.1",
   "description": "Civil 3D / AutoCAD .NET API knowledge base — 48 skills, 6 MCP tools, 4 agents, 8,330 types",
   "skills": "./skills/"
 }
